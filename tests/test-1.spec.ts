@@ -1,0 +1,32 @@
+// import { test, expect } from '@playwright/test';
+//
+// test('test', async ({ page }) => {
+//   await page.goto('https://www.saucedemo.com/');
+//   await page.locator('[data-test="username"]').click();
+//   await page.locator('[data-test="username"]').fill('standard_user');
+//   await page.locator('[data-test="password"]').click();
+//   await page.locator('[data-test="password"]').fill('sec ');
+//   await page.locator('[data-test="password"]').click();
+//   await page.locator('[data-test="password"]').fill('secret_saucse');
+//   await page.locator('[data-test="password"]').press('Enter');
+//   await page.locator('[data-test="login-button"]').click();
+//   await page.locator('[data-test="password"]').click();
+//   await page.locator('[data-test="password"]').fill('secret_saucs');
+//   await page.locator('[data-test="login-button"]').click();
+//   await page.locator('[data-test="login-button"]').click();
+//   await page.locator('[data-test="password"]').click();
+//   await page.locator('path').nth(1).click();
+//   await page.locator('[data-test="password"]').fill('secret_sauce');
+//   await page.goto('https://www.saucedemo.com/inventory.html');
+//   await page.locator('[data-test="product-sort-container"]').selectOption('za');
+//   await page.locator('[data-test="product-sort-container"]').selectOption('lohi');
+//   await page.locator('[data-test="product-sort-container"]').selectOption('hilo');
+//   await page.goto('https://www.saucedemo.com/checkout-step-one.html');
+//   await page.locator('[data-test="firstName"]').fill('mahmoud');
+//   await page.locator('[data-test="lastName"]').press('CapsLock');
+//   await page.locator('[data-test="postalCode"]').fill('1234');
+//   await page.goto('https://www.saucedemo.com/checkout-step-one.html');
+//   await page.locator('[data-test="firstName"]').fill('123');
+//   await page.locator('[data-test="lastName"]').fill('231');
+//   await page.locator('[data-test="postalCode"]').fill('EW');
+// });
